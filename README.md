@@ -6,9 +6,9 @@ Hardened by [Chainguard](https://www.chainguard.dev) from the upstream action at
 
 ## Versions
 
-| Version | Tag | Upstream commit |
-|---------|-----|-----------------|
-| v2.0.0 | [`v2.0.0`](https://github.com/chainguard-actions/mathiasvr-command-output/tree/v2.0.0) | [`34408ea`](https://github.com/mathiasvr/command-output/commit/34408ea3d0528273faff3d9e201761ae96106cd0) |
+| Version | Tag | Upstream commit | Hardening report |
+|---------|-----|-----------------|------------------|
+| v2.0.0 | [`v2.0.0`](https://github.com/chainguard-actions/mathiasvr-command-output/tree/v2.0.0) | [`34408ea`](https://github.com/mathiasvr/command-output/commit/34408ea3d0528273faff3d9e201761ae96106cd0) | [`HARDENING.md`](https://github.com/chainguard-actions/mathiasvr-command-output/blob/v2.0.0/HARDENING.md) |
 
 ## Privacy
 
