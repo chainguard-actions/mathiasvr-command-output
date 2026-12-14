@@ -4,8 +4,13 @@
   "version": "v2.0.0",
   "commit_sha": "34408ea3d0528273faff3d9e201761ae96106cd0",
   "url": "https://github.com/mathiasvr/command-output",
-  "policy_sha": "d636be7e43ef829af6e853da6b3c7566db9f72fe",
+  "policy_sha": "374911c4be584df24e6da57af2d990570ef0f859",
   "test_policy_sha": "843adf9e4b8f85d0c08b27b9d0b09dd094b54702",
   "test_agent_version": "2",
-  "harden_agent_version": "2"
+  "harden_agent_version": "2",
+  "dist_artifact": {
+    "gcs_uri": "gs://patch-actions-node-artifacts/dist-artifacts/mathiasvr/command-output/v2.0.0/sha256-80a4510010923bf912bcc0d571b6e5bf55333d213a4aec5c8b1feb03dba6b67a.tar.gz",
+    "sha256": "80a4510010923bf912bcc0d571b6e5bf55333d213a4aec5c8b1feb03dba6b67a",
+    "size_bytes": 22297
+  }
 }
